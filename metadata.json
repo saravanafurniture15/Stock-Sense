@@ -1,0 +1,5 @@
+{
+  "name": "StockSense AI",
+  "description": "A modern inventory management dashboard featuring Excel/CSV upload, real-time stock tracking (Gross Wt, Pcs), low stock alerts, and Gemini AI-powered inventory analysis.",
+  "requestFramePermissions": []
+}
